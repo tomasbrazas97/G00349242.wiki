@@ -11,8 +11,11 @@
 **Lose fat page: **User is presented with helpful information based on this goal. A caloric deficit calculator is present at the bottom to calculate deficit calories needed to burn fat and lose weight.
 
 **Build muscle page: **User is presented with helpful information based on this goal.
+
 **Get Stronger page:** User is presented with helpful information based on this goal.
+
 **Improve Endurance page: **User is presented with helpful information based on this goal.
+
 **Improve Flexibility page:** User is presented with helpful information based on this goal.
 
 
